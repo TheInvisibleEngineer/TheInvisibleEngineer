@@ -8,7 +8,7 @@ Engineer, independent cross-domain researcher and interaction design researcher 
 
 **Writing:** [Substack](https://substack.com/@theinvisibleengineer) · [Medium](https://medium.com/@quod.me.non.interficit.me.cor) · [LinkedIn](https://www.linkedin.com/in/ani-meunier-6300543bb)
 
-**Music:** released as Ani Meunier on my label Integer Music Productions · [Spotify](https://open.spotify.com/artist/4x62zi6AkozkHA2uRqS748) · [YouTube](https://www.youtube.com/@IntegerMusicProductions)
+**Music:** released as Ani Meunier on my label Integer Music Productions · [Spotify](https://open.spotify.com/artist/4x62zi6AkozkHA2uRqS748) · [YouTube](https://www.youtube.com/channel/UC_9b-DbYb7uJfZ0P2RhwZ0w)
 
 ## Open source
 
