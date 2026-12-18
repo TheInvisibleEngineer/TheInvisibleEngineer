@@ -2,7 +2,7 @@
 
 *See the patterns with me, before they get named.*
 
-Engineer, independent cross-domain researcher and interaction design researcher from Belgium (she/her). I study fields deeply, then connect them through the universal patterns they share, with living beings as the reference design: medicine, psychology, food, water and biotech, alongside AI, software and energy systems. I work with Claude as a collaborative partner.
+Engineer, independent cross-domain researcher and interaction design researcher from Belgium (she/her). I study fields deeply, then connect them through the universal patterns they share, with living beings as the reference design: medicine, psychology, food, water and biotech, alongside AI, software and energy systems. I work with different AI models as collaborative partners.
 
 **Site:** [theinvisibleengineer.github.io](https://theinvisibleengineer.github.io/) · **Research:** [ORCID 0009-0000-8370-5708](https://orcid.org/0009-0000-8370-5708)
 
