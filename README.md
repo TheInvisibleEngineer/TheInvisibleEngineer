@@ -26,4 +26,4 @@ More publications follow on [ORCID](https://orcid.org/0009-0000-8370-5708).
 
 ## Open source
 
-- [SteadyRig](https://github.com/TheInvisibleEngineer/SteadyRig): a free stability tool for AORUS gaming laptops.
+- [SteadyRig](https://github.com/TheInvisibleEngineer/SteadyRig): a free stability tool for AORUS gaming laptops with 8 GB of video memory (such as the 15G XC, 15G YC and 15P XD), so they stay calm and stable for years.
